@@ -1,0 +1,24 @@
+# Io build artifacts
+_build/
+*.o
+*.so
+*.dylib
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test outputs
+tests/output/
+*.ppm
+*.pgm
+*.png
